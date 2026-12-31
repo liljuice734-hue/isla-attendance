@@ -32,3 +32,5 @@ dialog { border: 0; border-radius: 14px; width: min(36rem, calc(100% - 2rem)); p
 @media (prefers-reduced-motion: no-preference) { #done { animation: in .15s; } @keyframes in { from { opacity: 0; } } }
 dialog form > .main { margin-top: .8rem; } th small { font-weight: 400; } .night { background: #d3efe3; border-radius: 9px; padding: .6rem 1rem; margin: 0 0 1rem; }
 @media (max-width: 560px) { .mover h1 { order: -1; flex-basis: 100%; } .day, .day tbody, .day tr { display: block; } .day thead, .day .starts { display: none; } .day tr { display: grid; grid-template-columns: 1fr auto; border-bottom: 1px solid var(--line); padding: .3rem 0; } .day tr > * { border: 0; padding: .2rem .7rem; } .day tr > :nth-child(even) { text-align: right; } .day td:nth-child(3) { grid-area: 1 / 2; text-align: right; } .day td:nth-child(4) { grid-area: 2 / 2; text-align: right; } .day td:nth-child(5) { grid-area: 2 / 1; text-align: left; } }
+/* Below the keys, so that it cannot push them away under a finger. */
+#net { position: sticky; bottom: 0; }

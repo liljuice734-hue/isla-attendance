@@ -1,6 +1,6 @@
 # Isla Attendance: first version
 
-1 January 2027. On this PC only. Not on GitHub or the website.
+1 January 2027. Public on GitHub since the same day.
 
 ## Checked
 
@@ -18,3 +18,7 @@
 
 - A real phone. Edge was only set to a phone's size
 - Real HTTPS, and many people clocking in at once
+
+## Fixed later the same day
+
+- When the internet dropped while someone typed their PIN, the "No internet" line pushed the keys down by 45 pixels, and the next tap could hit the wrong number. The line is now below the keys. Measured before and after in a browser; all 34 tests passed.
